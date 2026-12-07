@@ -1,0 +1,8 @@
+<p>{{ title() }}</p>
+<a href="{{ healthUrl() }}" (click)="checkHealth($event)">Check API Health</a>
+
+@if (health()) {
+  <div>
+    <p>API Status: {{ health()?.status }}</p>
+  </div>
+}

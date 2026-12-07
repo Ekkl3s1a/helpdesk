@@ -1,0 +1,16 @@
+# Turborepo & Node
+.turbo/
+node_modules/
+dist/
+.angular/
+
+# Python / FastAPI
+apps/api/.venv/
+**/__pycache__/
+*.pyc
+.env
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
