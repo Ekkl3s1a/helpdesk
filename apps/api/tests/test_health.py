@@ -1,5 +1,5 @@
 from fastapi.testclient import TestClient
-from api.app.main import create_app
+from app.main import create_app
 
 def test_health():
     r = TestClient(create_app()).get("/api/health")
